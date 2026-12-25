@@ -19,6 +19,10 @@
 3. **平板／手機觸控左右滑動翻頁**（[app.js](file:///d:/昆蟲生態/js/app.js)、[index.html](file:///d:/昆蟲生態/index.html)、[style.css](file:///d:/昆蟲生態/css/style.css)）：
    - 於 `#storybook-book`（繪本故事）與 `#reader-card`（主題小學堂）新增 `_bindSwipeNavigation` 觸控滑動翻頁（左滑下一頁、右滑上一頁；具水平門檻 48px、防垂直捲動誤觸、忽略按鈕與多指手勢、最後一頁不誤跳測驗）。
    - 於平板／手機版繪本底列顯示「👆 左右滑動也可以翻頁」提示，並加上 `touch-action: pan-y`。
+4. **Git 初始化與 GitHub Pages 部署**：
+   - 新增 `.gitignore`、`.nojekyll`，初始化 `main` 分支並推上公開倉庫 `https://github.com/grethel1988-ai/insect-explorer`。
+   - 啟用 GitHub Pages，正式上線網址：`https://grethel1988-ai.github.io/insect-explorer/`。
+   - 產出課堂投影／列印用 QR Code：[qrcode-insect-explorer.png](file:///d:/昆蟲生態/qrcode-insect-explorer.png)。
 
 ---
 
@@ -94,5 +98,5 @@
 ---
 
 ## 下一步建議
-1. **Git 版本控制與部署**：`d:\昆蟲生態` 目前尚未初始化 Git，可執行 `git init` 並推上 GitHub 開啟 **GitHub Pages**，產出 QR Code 讓全班學生用平板掃碼自學。
-2. **平板／手機觸控體驗加強**：為繪本加入左右滑動手勢翻頁（swipe），並依實際班級試用結果微調注音與題目難度（修改 [curriculum.js](file:///d:/昆蟲生態/js/data/curriculum.js) 後重跑 `py -X utf8 scripts/generate_audio.py`）。
+1. **實體平板／手機試用驗收**：掃描 [qrcode-insect-explorer.png](file:///d:/昆蟲生態/qrcode-insect-explorer.png) 開啟線上網站，實測繪本與小學堂的手指左右滑動翻頁、語音朗讀播放與測驗點擊操作。
+2. **班級課堂微調**：依學生實際使用回饋調整注音、題目難度或補充教材（修改 [curriculum.js](file:///d:/昆蟲生態/js/data/curriculum.js) 後重跑 `py -X utf8 scripts/generate_audio.py`，再 `git push` 即可自動更新網站）。
