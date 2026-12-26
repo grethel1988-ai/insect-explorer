@@ -108,7 +108,7 @@
           promptHtml: `故事裡的主角「${r('纖', 'ㄒㄧㄢ')}紅蜻蜓」，只在台灣哪一個地區才看得到？`,
           speakText: '故事裡的主角纖紅蜻蜓，只在台灣哪一個地區才看得到？',
           options: [
-            { emoji: '🏞️', textHtml: `南投（埔里、魚池、國姓的草${r('澤', 'ㄗㄜˊ')}濕地）` },
+            { emoji: '🏞️', textHtml: '南投' },
             { emoji: '🏖️', textHtml: '海邊的沙灘上' },
             { emoji: '🏔️', textHtml: '下雪的高山頂端' },
             { emoji: '🏙️', textHtml: '高樓大廈的陽台' }
@@ -161,7 +161,7 @@
         },
         {
           type: 'drag-order',
-          promptHtml: `請把故事裡「${r('纖', 'ㄒㄧㄢ')}紅蜻蜓」長大的過程，照正確順序排好（1 → 2 → 3）！`,
+          promptHtml: `請把故事裡「${r('纖', 'ㄒㄧㄢ')}紅蜻蜓」長大的過程，照正確順序排好！`,
           speakText: '請把故事裡纖紅蜻蜓長大的過程，照正確順序排好！',
           items: [
             { id: 'ds3', emoji: '❤️', labelHtml: `爬上水草${r('羽', 'ㄩˇ')}化成鮮紅蜻蜓` },
@@ -313,7 +313,7 @@
         },
         {
           type: 'drag-order',
-          promptHtml: `高雄巨山蟻是完全變態昆蟲，請把故事裡牠長大的順序排好（1 → 2 → 3 → 4）！`,
+          promptHtml: `高雄巨山蟻是完全變態昆蟲，請把故事裡牠長大的順序排好！`,
           speakText: '高雄巨山蟻是完全變態昆蟲，請把故事裡牠長大的順序排好！',
           items: [
             { id: 'as3', emoji: '🫛', labelHtml: `吐絲結${r('繭', 'ㄐㄧㄢˇ')}化${r('蛹', 'ㄩㄥˇ')}` },
@@ -443,11 +443,11 @@
           options: [
             { emoji: '🎺', textHtml: '吹喇叭唱歌' },
             { emoji: '🎁', textHtml: '送一顆大石頭當禮物' },
-            { emoji: '🌸', textHtml: `淡淡的香氣（性${r('費', 'ㄈㄟˋ')}${r('洛', 'ㄌㄨㄛˋ')}${r('蒙', 'ㄇㄥˊ')}）` },
+            { emoji: '🌸', textHtml: '淡淡的香氣' },
             { emoji: '💃', textHtml: '在地上跳 8 字舞' }
           ],
           answerIndex: 2,
-          explanationHtml: `答對了！小紫斑蝶雄蝶會散發淡淡的香氣（性${r('費', 'ㄈㄟˋ')}${r('洛', 'ㄌㄨㄛˋ')}${r('蒙', 'ㄇㄥˊ')}）吸引雌蝶。`,
+          explanationHtml: `答對了！小紫斑蝶雄蝶會散發淡淡的香氣吸引雌蝶。`,
           retryHintHtml: `回想第 4 頁，小紫斑蝶男生求愛時會散發出什麼呢？`
         },
         {
@@ -466,7 +466,7 @@
         },
         {
           type: 'drag-order',
-          promptHtml: `請把小紫斑蝶一生變身的順序排好（1 → 2 → 3 → 4）！`,
+          promptHtml: `請把小紫斑蝶一生變身的順序排好！`,
           speakText: '請把小紫斑蝶一生變身的順序排好！',
           items: [
             { id: 'bs4', emoji: '🦋', labelHtml: `展翅南飛的小紫斑蝶` },
@@ -563,8 +563,8 @@
       quizzes: [
         {
           type: 'choice',
-          promptHtml: `故事裡的「東方蜂（台灣野蜂）」和西洋蜂相比，有什麼特別的本領？`,
-          speakText: '故事裡的東方蜂台灣野蜂，和西洋蜂相比，有什麼特別的本領？',
+          promptHtml: `故事裡的「東方蜂」和西洋蜂相比，有什麼特別的本領？`,
+          speakText: '故事裡的東方蜂，和西洋蜂相比，有什麼特別的本領？',
           options: [
             { emoji: '❄️', textHtml: '耐寒又勤勞，清晨就敢出門尋找山林零星小野花' },
             { emoji: '🐋', textHtml: '體型像小鳥一樣巨大' },
@@ -619,7 +619,7 @@
         },
         {
           type: 'drag-order',
-          promptHtml: `請把東方蜂工蜂長大後換的三種工作，依順序排好（1 → 2 → 3）！`,
+          promptHtml: `請把東方蜂工蜂長大後換的三種工作，依順序排好！`,
           speakText: '請把東方蜂工蜂長大後換的三種工作，依順序排好！',
           items: [
             { id: 'es3', emoji: '🌸', labelHtml: '出門尋找花蜜的「採蜜外勤隊」' },

@@ -85,7 +85,7 @@ const CURRICULUM = [
           { emoji: '🦶', textHtml: '頭、胸、腹各長兩隻' }
         ],
         answerIndex: 1,
-        explanationHtml: `答對了！所有昆蟲的六隻腳（三對腳）全部都長在「${r('胸', 'ㄒㄩㄥ')}部」喔！`,
+        explanationHtml: `答對了！所有昆蟲的六隻腳全部都長在「${r('胸', 'ㄒㄩㄥ')}部」喔！`,
         retryHintHtml: `再想一想，口訣裡說六隻腳全部長在身體中間的哪裡呢？`
       },
       {
@@ -93,7 +93,7 @@ const CURRICULUM = [
         promptHtml: `請把下面的小動物，放進「是昆蟲」或「不是昆蟲」的籃子裡！`,
         speakText: '請把下面的小動物，放進是昆蟲或不是昆蟲的籃子裡！',
         bins: [
-          { id: 'insect', label: '✅ 是昆蟲（6隻腳）' },
+          { id: 'insect', label: '✅ 是昆蟲' },
           { id: 'not-insect', label: '❌ 不是昆蟲' }
         ],
         items: [
@@ -285,8 +285,8 @@ const CURRICULUM = [
     quizzes: [
       {
         type: 'choice',
-        promptHtml: `蜻蜓媽媽用尾巴輕輕點水面（「蜻蜓點水」），請問牠正在做什麼？`,
-        speakText: '蜻蜓媽媽用尾巴輕輕點水面，蜻蜓點水，請問牠正在做什麼？',
+        promptHtml: `蜻蜓媽媽用尾巴輕輕點水面，請問牠正在做什麼？`,
+        speakText: '蜻蜓媽媽用尾巴輕輕點水面，請問牠正在做什麼？',
         options: [
           { emoji: '🥤', textHtml: '口渴了正在喝水' },
           { emoji: '🥚', textHtml: '把卵分散產在水裡' },
@@ -299,8 +299,8 @@ const CURRICULUM = [
       },
       {
         type: 'choice',
-        promptHtml: `蜻蜓屬於哪一種變態昆蟲，牠的生長過程裡有沒有「${r('蛹', 'ㄩㄥˇ')}」？`,
-        speakText: '蜻蜓屬於哪一種變態昆蟲，牠的生長過程裡有沒有蛹？',
+        promptHtml: '蜻蜓屬於哪一種變態昆蟲？',
+        speakText: '蜻蜓屬於哪一種變態昆蟲？',
         options: [
           { emoji: '💧', textHtml: `不完全變態，沒有${r('蛹', 'ㄩㄥˇ')}期` },
           { emoji: '🟢', textHtml: `完全變態，有${r('蛹', 'ㄩㄥˇ')}期` },
@@ -368,12 +368,12 @@ const CURRICULUM = [
       },
       {
         type: 'drag-order',
-        promptHtml: `蜻蜓是「不完全變態」昆蟲，請把牠的成長順序由小到大排好（1 → 2 → 3）！`,
+        promptHtml: `蜻蜓是「不完全變態」昆蟲，請把牠的成長順序由小到大排好！`,
         speakText: '蜻蜓是不完全變態昆蟲，請把牠的成長順序由小到大排好！',
         items: [
-          { id: 'st3', emoji: '✨', labelHtml: '成蟲（蜻蜓）' },
-          { id: 'st1', emoji: '🥚', labelHtml: '卵（產在水裡）' },
-          { id: 'st2', emoji: '🦐', labelHtml: `水${r('蠆', 'ㄔㄞˋ')}（水中稚蟲）` }
+          { id: 'st3', emoji: '✨', labelHtml: '成蟲' },
+          { id: 'st1', emoji: '🥚', labelHtml: '卵' },
+          { id: 'st2', emoji: '🦐', labelHtml: `水${r('蠆', 'ㄔㄞˋ')}` }
         ],
         correctOrder: ['st1', 'st2', 'st3'],
         explanationHtml: `答對了！蜻蜓沒有${r('蛹', 'ㄩㄥˇ')}期，是「卵 → 水${r('蠆', 'ㄔㄞˋ')} → 成蟲」三個階段。`
@@ -854,8 +854,8 @@ const CURRICULUM = [
     quizzes: [
       {
         type: 'choice',
-        promptHtml: `冬天時，會成群飛到南台灣山谷（如高雄茂林「紫蝶幽谷」）群聚越冬，而且翅膀在陽光下閃著紫藍光澤的是哪一種蝴蝶？`,
-        speakText: '冬天時，會成群飛到南台灣山谷紫蝶幽谷群聚越冬，翅膀在陽光下閃著紫藍光澤的是哪一種蝴蝶？',
+        promptHtml: `冬天時，會成群飛到南台灣山谷群聚越冬，而且翅膀在陽光下閃著紫藍光澤的是哪一種蝴蝶？`,
+        speakText: '冬天時，會成群飛到南台灣山谷群聚越冬，翅膀在陽光下閃著紫藍光澤的是哪一種蝴蝶？',
         options: [
           { emoji: '💜', textHtml: '小紫斑蝶' },
           { emoji: '🎀', textHtml: '台灣寬尾鳳蝶' },
@@ -931,19 +931,19 @@ const CURRICULUM = [
           { id: 'b2', leftHtml: '👑 台灣寬尾鳳蝶', rightHtml: `國寶蝶，有寬大尾突、吃台灣${r('檫', 'ㄔㄚˊ')}樹` },
           { id: 'b3', leftHtml: '🌀 捲曲吸管口器', rightHtml: '伸進花朵裡吸食甜甜的花蜜' },
           { id: 'b4', leftHtml: `✨ 翅膀細小${r('鱗', 'ㄌㄧㄣˊ')}粉`, rightHtml: '形成彩色花紋、防水與保護色' },
-          { id: 'b5', leftHtml: '🐛 毛毛蟲（幼蟲）', rightHtml: `大口啃食葉子並多次${r('蛻', 'ㄊㄨㄟˋ')}皮長大` }
+          { id: 'b5', leftHtml: '🐛 毛毛蟲', rightHtml: `大口啃食葉子並多次${r('蛻', 'ㄊㄨㄟˋ')}皮長大` }
         ],
         explanationHtml: `5 組全部配對成功！你已經變成小小台灣蝴蝶專家囉！`
       },
       {
         type: 'drag-order',
-        promptHtml: `蝴蝶是「完全變態」昆蟲，請把牠的魔法大變身順序排好（1 → 2 → 3 → 4）！`,
+        promptHtml: `蝴蝶是「完全變態」昆蟲，請把牠的魔法大變身順序排好！`,
         speakText: '蝴蝶是完全變態昆蟲，請把牠的魔法大變身順序排好！',
         items: [
           { id: 'bf3', emoji: '🟢', labelHtml: `${r('蛹', 'ㄩㄥˇ')}` },
           { id: 'bf1', emoji: '🥚', labelHtml: '卵' },
-          { id: 'bf4', emoji: '🦋', labelHtml: '成蟲（蝴蝶）' },
-          { id: 'bf2', emoji: '🐛', labelHtml: '幼蟲（毛毛蟲）' }
+          { id: 'bf4', emoji: '🦋', labelHtml: '成蟲' },
+          { id: 'bf2', emoji: '🐛', labelHtml: '幼蟲' }
         ],
         correctOrder: ['bf1', 'bf2', 'bf3', 'bf4'],
         explanationHtml: `答對了！蝴蝶的完全變態是「卵 → 幼蟲 → ${r('蛹', 'ㄩㄥˇ')} → 成蟲」四個階段。`
@@ -1200,8 +1200,8 @@ const CURRICULUM = [
       },
       {
         type: 'choice',
-        promptHtml: `蜜蜂幼蟲在六角形蜂房裡吃飽準備化${r('蛹', 'ㄩㄥˇ')}時，工蜂會用什麼替蜂房「蓋上蓋子（封蓋）」？`,
-        speakText: '蜜蜂幼蟲在六角形蜂房裡吃飽準備化蛹時，工蜂會用什麼替蜂房蓋上蓋子封蓋？',
+        promptHtml: `蜜蜂幼蟲在六角形蜂房裡吃飽準備化${r('蛹', 'ㄩㄥˇ')}時，工蜂會用什麼替蜂房「蓋上蓋子」？`,
+        speakText: '蜜蜂幼蟲在六角形蜂房裡吃飽準備化蛹時，工蜂會用什麼替蜂房蓋上蓋子？',
         options: [
           { emoji: '🧱', textHtml: `自己分泌的蜂${r('蠟', 'ㄌㄚˋ')}` },
           { emoji: '🍃', textHtml: '撿來的乾樹葉' },
@@ -1217,22 +1217,22 @@ const CURRICULUM = [
         promptHtml: `蜂巢裡大家各司其職！請把「成員或舞步」和「工作內容」全部連起來：`,
         speakText: '蜂巢裡大家各司其職！請把成員或舞步和工作內容全部連起來！',
         pairs: [
-          { id: 'be1', leftHtml: '🍼 保育蜂（最年輕）', rightHtml: '在蜂巢裡餵食照顧幼蟲' },
-          { id: 'be2', leftHtml: '🧱 築巢蜂（10天後）', rightHtml: `分泌蜂${r('蠟', 'ㄌㄚˋ')}蓋蜂房和打掃` },
-          { id: 'be3', leftHtml: '🌻 採蜜蜂（3週後）', rightHtml: '飛出門採花蜜和花粉' },
-          { id: 'be4', leftHtml: '👑 蜂王（體型最大）', rightHtml: '在六角蜂房底部專心產卵' },
+          { id: 'be1', leftHtml: '🍼 保育蜂', rightHtml: '在蜂巢裡餵食照顧幼蟲' },
+          { id: 'be2', leftHtml: '🧱 築巢蜂', rightHtml: `分泌蜂${r('蠟', 'ㄌㄚˋ')}蓋蜂房和打掃` },
+          { id: 'be3', leftHtml: '🌻 採蜜蜂', rightHtml: '飛出門採花蜜和花粉' },
+          { id: 'be4', leftHtml: '👑 蜂王', rightHtml: '在六角蜂房底部專心產卵' },
           { id: 'be5', leftHtml: '♾️ 8 字形擺尾舞', rightHtml: '告訴同伴遠處花朵的方向與距離' }
         ],
         explanationHtml: `5 組全部連對！你已經完全了解蜜蜂王國的分工與跳舞秘密了！`
       },
       {
         type: 'drag-order',
-        promptHtml: `請依照工蜂長大的先後順序，排出牠換工作的 3 個階段（1 → 2 → 3）！`,
+        promptHtml: `請依照工蜂長大的先後順序，排出牠換工作的 3 個階段！`,
         speakText: '請依照工蜂長大的先後順序，排出牠換工作的三個階段！',
         items: [
-          { id: 'w3', emoji: '🌻', labelHtml: '採蜜蜂（滿 3 週）' },
-          { id: 'w1', emoji: '🍼', labelHtml: `保育蜂（剛${r('羽', 'ㄩˇ')}化）` },
-          { id: 'w2', emoji: '🧱', labelHtml: '築巢蜂（10 天後）' }
+          { id: 'w3', emoji: '🌻', labelHtml: '採蜜蜂' },
+          { id: 'w1', emoji: '🍼', labelHtml: '保育蜂' },
+          { id: 'w2', emoji: '🧱', labelHtml: '築巢蜂' }
         ],
         correctOrder: ['w1', 'w2', 'w3'],
         explanationHtml: `答對了！工蜂會先當「保育蜂」，再當「築巢蜂」，最後成為「採蜜蜂」。`
@@ -1315,13 +1315,13 @@ const CURRICULUM = [
         promptHtml: `【第 4 關】螞蟻王國裡的工蟻與兵蟻，以及蜜蜂王國裡的工蜂，牠們其實全部都是男生還是女生？`,
         speakText: '第四關：螞蟻王國裡的工蟻與兵蟻，以及蜜蜂王國裡的工蜂，牠們其實全部都是男生還是女生？',
         options: [
-          { emoji: '👧', textHtml: `全部都是女生（${r('雌', 'ㄘˊ')}性）` },
-          { emoji: '👦', textHtml: '全部都是男生（雄性）' },
+          { emoji: '👧', textHtml: '全部都是女生' },
+          { emoji: '👦', textHtml: '全部都是男生' },
           { emoji: '👫', textHtml: '男生女生剛好各一半' },
           { emoji: '❓', textHtml: '昆蟲沒有分男生女生' }
         ],
         answerIndex: 0,
-        explanationHtml: `答對了！工蟻、兵蟻、工蜂通通都是勤勞的女生（${r('雌', 'ㄘˊ')}性），雄蟻與雄蜂則專責空中婚飛交配！`,
+        explanationHtml: `答對了！工蟻、兵蟻、工蜂通通都是勤勞的女生，雄蟻與雄蜂則專責空中婚飛交配！`,
         retryHintHtml: `回想一下「秘密大公開！男生和女生」那一頁喔！`
       },
       {
@@ -1340,8 +1340,8 @@ const CURRICULUM = [
       },
       {
         type: 'choice',
-        promptHtml: `【第 6 關】下列哪一種台灣本土螞蟻是「全台灣體型最大」的螞蟻（身長超過 1 公分），全身深黑有光澤？`,
-        speakText: '第六關：下列哪一種台灣本土螞蟻是全台灣體型最大的螞蟻，身長超過一公分，全身深黑有光澤？',
+        promptHtml: `【第 6 關】下列哪一種台灣本土螞蟻是「全台灣體型最大」的螞蟻，全身深黑有光澤？`,
+        speakText: '第六關：下列哪一種台灣本土螞蟻是全台灣體型最大的螞蟻，全身深黑有光澤？',
         options: [
           { emoji: '🌲', textHtml: `${r('蓬', 'ㄆㄥˊ')}萊家蟻` },
           { emoji: '💛', textHtml: '高雄巨山蟻' },
@@ -1368,7 +1368,7 @@ const CURRICULUM = [
       },
       {
         type: 'choice',
-        promptHtml: `【第 8 關】關於台灣原生種「東方蜂（野蜂）」和「西洋蜂」的比較，哪一個說法是正確的？`,
+        promptHtml: `【第 8 關】關於台灣原生種「東方蜂」和「西洋蜂」的比較，哪一個說法是正確的？`,
         speakText: '第八關：關於台灣原生種東方蜂和西洋蜂的比較，哪一個說法是正確的？',
         options: [
           { emoji: '🖤', textHtml: '東方蜂體型較小偏黑、耐寒，還會用「熱蜂球」擊退虎頭蜂' },
@@ -1378,11 +1378,11 @@ const CURRICULUM = [
         ],
         answerIndex: 0,
         explanationHtml: `答對了！東方蜂偏黑耐寒，還會用熱蜂球退敵；西洋蜂體型較大、金黃條紋明顯、產蜜量高。`,
-        retryHintHtml: `想想看，台灣原生的野蜂（東方蜂）是偏黑還是偏黃呢？`
+        retryHintHtml: `想想看，台灣原生的野蜂是偏黑還是偏黃呢？`
       },
       {
         type: 'choice',
-        promptHtml: `【第 9 關】水${r('蠆', 'ㄔㄞˋ')}（蜻蜓幼蟲）和毛毛蟲（蝴蝶幼蟲）吃東西的方式有什麼不一樣？`,
+        promptHtml: `【第 9 關】水${r('蠆', 'ㄔㄞˋ')}和毛毛蟲吃東西的方式有什麼不一樣？`,
         speakText: '第九關：水蠆和毛毛蟲吃東西的方式有什麼不一樣？',
         options: [
           { emoji: '🦾🍃', textHtml: `水${r('蠆', 'ㄔㄞˋ')}用伸縮夾子下巴抓小蟲吃；毛毛蟲用嘴巴大口啃葉子` },
@@ -1429,7 +1429,7 @@ const CURRICULUM = [
         promptHtml: `【終極翻翻樂・8 張卡片】翻開卡片記住位置，把 4 組「昆蟲與獨門絕招」配成對吧！`,
         speakText: '終極翻翻樂，八張卡片記憶配對！翻開卡片記住位置，把四組昆蟲與獨門絕招配成對吧！',
         pairs: [
-          { id: 'm1', aEmoji: '💎', aHtml: '蜻蜓', bEmoji: '💧', bHtml: `不完全變態（無${r('蛹', 'ㄩㄥˇ')}期）` },
+          { id: 'm1', aEmoji: '💎', aHtml: '蜻蜓', bEmoji: '💧', bHtml: '不完全變態' },
           { id: 'm2', aEmoji: '🐜', aHtml: '螞蟻', bEmoji: '🧪', bHtml: `用${r('費', 'ㄈㄟˋ')}${r('洛', 'ㄌㄨㄛˋ')}${r('蒙', 'ㄇㄥˊ')}排隊搬食物` },
           { id: 'm3', aEmoji: '🦋', aHtml: '蝴蝶', bEmoji: '🌀', bHtml: '捲曲吸管吸花蜜' },
           { id: 'm4', aEmoji: '🐝', aHtml: '蜜蜂', bEmoji: '♾️', bHtml: '跳 8 字舞報花田方向' }

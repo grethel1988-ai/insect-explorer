@@ -73,7 +73,6 @@ class InsectExplorerApp {
       btnPassport: document.getElementById('btn-passport'),
       badgeCountPill: document.getElementById('badge-count-pill'),
 
-      btnStartWarmup: document.getElementById('btn-start-warmup'),
       btnSpeakIntro: document.getElementById('btn-speak-intro'),
       homeProgressText: document.getElementById('home-progress-text'),
       homeProgressFill: document.getElementById('home-progress-fill'),
@@ -179,11 +178,6 @@ class InsectExplorerApp {
       soundManager.playClick();
       this.renderPassport();
       this.showView('passport');
-    });
-
-    this.els.btnStartWarmup.addEventListener('click', () => {
-      soundManager.playClick();
-      this.openRead('warmup');
     });
 
     this.els.btnSpeakIntro.addEventListener('click', () => {
